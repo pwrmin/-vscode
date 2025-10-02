@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+
+        //ES6 추가문법 3    
+
+        //ForEach - only 순회목적 - return 값 없음
+        const numbers = [1, 2, 3, 4, 5];
+
+ /*        const result1 = numbers.forEach(e => {
+            console.log(e);
+            return e;
+        });
+        console.log(result1); */
+
+        // map - 순회목적 + return 값 있음
+        const result2 = numbers.map((e)=>{
+
+            const x2 = e * e;
+
+            return x2;
+        });
+        
+        console.log(result2);
+
+
+        const users = [
+            {id:1,name:'Ailce',salary:5000000},
+             {id:2,name:'Bob',salary:3000000},
+              {id:3,name:'Susan',salary:1500000}
+               
+        ];
+
+        //데이터에서 id와 name 만으로 구성된 배열을 생성하세요
+        const data = users.map(e => ({id : e.id, name : e.name}));
+        
+        console.log(data);
+
+
+    </script>
+
+</body>
+
+</html>

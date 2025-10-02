@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //ES6 추가문법 
+        //filter 함수 : filter 는 전달되는 파라미터 콜백의 return 값이 true 가 되는 경우에만 해당요소를 반환함.  
+
+        /*       const numbers = [1, 2, 3, 4, 5, 6];
+      
+             const result =  numbers.filter((e) => {
+      
+                
+                  return e % 2 == 0;
+      
+              });
+      
+                  console.log(result); */
+        /* 
+                 const numbers = [10, 15,23,34,43,54]; // 20보다 큰수만
+        
+                 const result = numbers.filter((e)=>{
+        
+                    return e > 20;
+                 });
+                 console.log(result);
+         */
+
+        /* const fruits = ["apple","grape","lemon","melon","orange","kiwi"]; // a가 들어가는 과일만
+
+        const result = fruits.filter(e => e.includes("a"))
+
+        console.log(result); */
+
+
+        /*     const users = [
+               { id: 1, name: 'Alice', age: 25 },
+               { id: 2, name: 'Bob', age: 30 },
+               { id: 3, name: 'Charlie', age: 35 }
+           ];
+   
+   
+           const result = users.filter(e => e.age >= 30)
+           console.log(result);    
+    */
+
+        const people = [
+            { name: 'Alice', age: 25, city: 'New York' },
+            { name: 'Bob', age: 30, city: 'San Francisco' },
+            { name: 'Charlie', age: 35, city: 'New York' },
+            { name: 'Dave', age: 40, city: 'San Francisco' }
+        ];
+
+        const result = people.filter(e => e.name != 'Alice');
+
+
+        console.log(result);
+
+    </script>
+</body>
+
+</html>

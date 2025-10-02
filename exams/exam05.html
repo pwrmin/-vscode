@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // Truthy
+        // true , 0 이 아닌 모든 숫자 , 문자열 , [] , {} , function(){} 
+        // Falsy 
+        // false , 0 ,  null , undefined , NaN , ""
+
+        // && 연산자    
+        // 왼쪽에서 오른쪽의 값을 받음 false 될때 까지 계속 쭉 나아감 
+        // 예) 사과 >> 0 만났을때 0이 false 라서 0에서 멈춤
+      /*   const result = "사과" && "오렌지" && "바나나"; 
+        
+        console.log(result); */
+
+        // || 연산자
+        // 하나라도 참이면 참인 or 연산자의 특징대로 연산 된다.
+        // 참을 만나기 전까지 계속 오른쪽으로 진행 -> 참을 만나는순간 만난 truthy 값을 반환하고 종료
+        // 끝까지 true 가 없으면 마지막 거짓값을 반환하고 종료
+
+
+        const result2 =  0 || "" || false;
+         console.log(result2);
+
+
+    </script>
+</body>
+
+</html>

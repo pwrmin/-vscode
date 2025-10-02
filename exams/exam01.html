@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        // ES6 버전에서 추가된 신규 문법
+        // 1. 배열 Destruct
+
+        //  const numbers = [1,2,3]; // a라는 변수는 10이라는 값으로 고정된 상수가 된다.
+        /*    const [a,b,c,d = 10] = numbers;
+        console.log(a,b,c); */
+
+        // 2. 객체 Destruct
+
+        const user = {id:1 , name:'Tom' , age:25};
+
+        const {id,name,age} = user;S
+
+        console.log(id,name,age);
+
+        function func({id,name}) {
+            // 아이디 : 1
+            // 이름 : Tom
+            console.log(`아이디 : ${id}`); // Literal Template
+            console.log(`이름 : ${name}`); 
+            
+            
+        }
+
+        func(user);
+        
+
+    </script>
+
+</body>
+</html>
